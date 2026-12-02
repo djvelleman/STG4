@@ -36,7 +36,9 @@ Statement inter_assoc (A B C : Set U) : (A ∩ B) ∩ C = A ∩ (B ∩ C) := by
   Hint "Notice that Lean has written the goal as `A ∩ B ∩ C = A ∩ (B ∩ C)`, with no
   parentheses on the left.  When an intersection of more than two sets is written
   without parentheses, Lean groups the intersections to the left, so this means
-  `(A ∩ B) ∩ C = A ∩ (B ∩ C)`.
+  `(A ∩ B) ∩ C = A ∩ (B ∩ C)`.  You can confirm this by hovering your mouse over each `∩`
+  on the left of the equal sign in the goal. The first highlights `A ∩ B`, and the second
+  highlights the whole left-hand side.
 
   To start this proof, use the tactic `ext x`."
   ext x

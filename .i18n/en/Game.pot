@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-20\n"
+"POT-Creation-Date: 2026-12-02\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -145,6 +145,13 @@ msgstr ""
 msgid "Again, work out the consequences of §0 first."
 msgstr ""
 
+#. §0: `push Not`
+#: Game/Levels/Combo/L01compunion.lean:38
+msgid "Although the goal is not a negative statement, it contains a negative statement that can\n"
+"be reexpressed as an equivalent positive statement.  The §0 tactic will find that\n"
+"statement and reexpress it."
+msgstr ""
+
 #. §0: `∅`
 #. §1: `A`
 #: Game/Levels/FamUnion/L01proveexists.lean:62
@@ -155,6 +162,18 @@ msgstr ""
 
 #: Game/Levels/Inter/L01and.lean:11
 msgid "And"
+msgstr ""
+
+#. §0: `h2 : x ∉ B`
+#. §1: `h2 : ¬x ∈ B`
+#. §2: `h2 : x ∈ B → False`
+#. §3: `«{h4}» : x ∈ B`
+#. §4: `exact h2 «{h4}»`
+#: Game/Levels/Comp/L01contra.lean:78
+msgid "As explained before, §0 means §1, which\n"
+"Lean interprets as §2.\n"
+"Applying this to your new assumption §3 will give the contradiction\n"
+"you need.  In other words, §4 will close the goal."
 msgstr ""
 
 #: Game/Levels/FamInter/L02intersubinter.lean:27
@@ -294,7 +313,7 @@ msgstr ""
 #. §11: `x ∈ A`
 #. §12: `h`
 #. §13: `exact`
-#: Game/Levels/Subset/L01exact.lean:53
+#: Game/Levels/Subset/L01exact.lean:54
 msgid "Congratulations! You have completed your first verified proof!\n"
 "\n"
 "Although this theorem was trivial, it illustrates an important fact: although we\n"
@@ -320,8 +339,10 @@ msgstr ""
 msgid "Do you know which half of the goal you're going to prove now?"
 msgstr ""
 
+#. §0: `compl_union`
 #: Game/Levels/Combo/L02compint.lean:36
-msgid "Do you see how you can now use the theorem from the previous level?"
+msgid "Do you see how you can now use the theorem §0, which you proved\n"
+"in the previous level?"
 msgstr ""
 
 #. §0: `«{s}»`
@@ -389,7 +410,7 @@ msgstr ""
 #. §4: `Set.inter_comm`
 #: Game/Levels/Inter/L07inter_comm.lean:23
 #: Game/Levels/Union/L05union_comm.lean:21
-#: Game/Levels/Combo/L01compunion.lean:23
+#: Game/Levels/Combo/L01compunion.lean:27
 #: Game/Levels/Combo/L02compint.lean:29
 msgid "For any sets §0 and §1, §2 is a proof of the\n"
 "statement §3.  In Mathlib, the name of this theorem is §4."
@@ -403,7 +424,7 @@ msgstr ""
 #: Game/Levels/Inter/L07inter_comm.lean:27
 #: Game/Levels/Union/L04union_sub_swap.lean:26
 #: Game/Levels/Union/L05union_comm.lean:25
-#: Game/Levels/Combo/L01compunion.lean:27
+#: Game/Levels/Combo/L01compunion.lean:31
 #: Game/Levels/Combo/L02compint.lean:33
 msgid "For any sets §0 and §1, §2."
 msgstr ""
@@ -480,15 +501,6 @@ msgstr ""
 msgid "For the second case, which half of the goal do you think you should try to prove?\n"
 "You can use §0 or §1 (or the equivalent tactics §2 or §3)\n"
 "to specify what goal you're going to prove."
-msgstr ""
-
-#. §0: `¬A ⊆ B`
-#. §1: `h3 : A ⊆ B`
-#. §2: `by_contra h3`
-#: Game/Levels/Comp/L01contra.lean:63
-msgid "For the theorem in this level, your goal is §0.  To use proof by contradiction\n"
-"in this proof, you must begin by introducing the assumption §1.  To do that, type\n"
-"§2"
 msgstr ""
 
 #. §0: `P`
@@ -600,7 +612,7 @@ msgstr ""
 #. §14: `A ⊆ B`
 #. §15: `B ⊆ A`
 #. §16: `apply Subset.antisymm`
-#. §17: `push_neg`
+#. §17: `push Not`
 #: Game/Levels/Comp/L04compcomp.lean:13
 msgid "How do we prove that two sets §0 and §1 are equal?  One way to do it is to use the theorem\n"
 "§2.  This theorem is pre-defined in this game; you don't need to prove it.\n"
@@ -739,7 +751,7 @@ msgstr ""
 #. §3: `A ⊆ C`
 #. §4: `Set.Subset.trans`
 #: Game/Levels/Subset/L06subtrans.lean:23
-#: Game/Levels/Comp/L04compcomp.lean:58
+#: Game/Levels/Comp/L04compcomp.lean:61
 msgid "If you have §0 and §1, then §2 is a proof of §3.\n"
 "In Mathlib, the name of this theorem is §4."
 msgstr ""
@@ -872,11 +884,11 @@ msgid "If your goal has the form §0, then the tactic §1 will set your goal to 
 "that is most relevant for the set theory game."
 msgstr ""
 
-#. §0: `push_neg`
+#. §0: `push Not`
 #. §1: `h`
-#. §2: `push_neg at h`
+#. §2: `push Not at h`
 #. §3: `h`
-#. §4: `push_neg`
+#. §4: `push Not`
 #. §5: `¬¬P`
 #. §6: `P`
 #. §7: `¬(P ∨ Q)`
@@ -889,6 +901,9 @@ msgstr ""
 #. §14: `∃ x, ¬P x`
 #. §15: `¬∃ x, P x`
 #. §16: `∀ x, ¬P x`
+#. §17: `push`
+#. §18: `Not`
+#. §19: `Not`
 #: Game/Levels/Comp/L04compcomp.lean:40
 msgid "If your goal is a negative statement, then the tactic §0 will try to reexpress it as\n"
 "an equivalent positive statement.  Similarly, if an assumption §1 is a negative\n"
@@ -900,7 +915,10 @@ msgid "If your goal is a negative statement, then the tactic §0 will try to ree
 "* §9 is converted to §10.\n"
 "* §11 is converted to §12.\n"
 "* §13 is converted to §14.\n"
-"* §15 is converted to §16."
+"* §15 is converted to §16.\n"
+"\n"
+"(§17 can be used with some operators other than §18, but in this game\n"
+"we only use it with §19.)"
 msgstr ""
 
 #. §0: `P ↔ Q`
@@ -928,11 +946,13 @@ msgstr ""
 #. §8: `h1 : Q`
 #. §9: `h2 : ¬Q`
 #. §10: `Q`
-#. §11: `h2 h1`
-#. §12: `False`
-#. §13: `h1 h2`
+#. §11: `h2 : ¬Q`
+#. §12: `h2 : Q → False`
+#. §13: `h2 h1`
 #. §14: `False`
-#: Game/Levels/Comp/L01contra.lean:27
+#. §15: `h1 h2`
+#. §16: `False`
+#: Game/Levels/Comp/L01contra.lean:31
 msgid "If your goal is §0, for some statement §1, then the tactic\n"
 "§2 will introduce the new assumption §3, and set the\n"
 "goal to be §4.  If your goal is a statement §5 that is not a negative\n"
@@ -941,8 +961,9 @@ msgid "If your goal is §0, for some statement §1, then the tactic\n"
 "\n"
 "To achieve your new goal, you will need to establish\n"
 "§8 and §9, for some statement §10.  If you can do that,\n"
-"then §11 will prove the goal §12.  Notice that §13 will not be\n"
-"recognized as a proof of §14; the negative statement must come first."
+"then, since §11 means §12, §13 will prove the goal\n"
+"§14.  Notice that §15 will not be\n"
+"recognized as a proof of §16; the negative statement must come first."
 msgstr ""
 
 #. §0: `A = B`
@@ -1062,7 +1083,7 @@ msgid "If §0 and §1 are sets, then we say that §2 is a *subset* of §3 if\n"
 "this situation, §23 is a proof of §24.\n"
 "\n"
 "See if you can use this to complete this level.  If you need a hint, click on\n"
-"\"Show more help!\"."
+"\"Next hint\"."
 msgstr ""
 
 #. §0: `A`
@@ -1213,7 +1234,7 @@ msgstr ""
 #. §0: `A`
 #. §1: `compl_compl A`
 #. §2: `Aᶜᶜ = A`
-#: Game/Levels/Comp/L04compcomp.lean:64
+#: Game/Levels/Comp/L04compcomp.lean:67
 msgid "If §0 is a set, then §1 is a proof of §2."
 msgstr ""
 
@@ -1360,7 +1381,7 @@ msgstr ""
 #. §10: `Q`
 #. §11: `intro`
 #. §12: `intro`
-#: Game/Levels/Subset/L04imp.lean:72
+#: Game/Levels/Subset/L04imp.lean:73
 msgid "In general, if your goal has the form §0, then the tactic §1 will add §2 to\n"
 "the list of assumptions and set §3 to be the goal.  If you have assumptions\n"
 "§4 and §5, then §6 is a proof of §7.  This is another example of a proof\n"
@@ -1445,7 +1466,7 @@ msgid "In mathematical writing, the union of the family §0 is usually denoted �
 msgstr ""
 
 #. §0: `exact h`
-#: Game/Levels/Subset/L01exact.lean:49
+#: Game/Levels/Subset/L01exact.lean:50
 msgid "In order to complete this proof, type §0 in the text box\n"
 "under the goal and click on \"Execute\" or hit the \"Return\" or \"Enter\" key."
 msgstr ""
@@ -1582,7 +1603,7 @@ msgstr ""
 
 #. §0: `compl_union`
 #. §1: `compl_union`
-#. §2: `push_neg`
+#. §2: `push Not`
 #: Game/Levels/FamCombo/L01compunion.lean:14
 msgid "In this level you'll prove a generalization of the theorem §0 that you proved\n"
 "in Combination World.  That theorem was about the complement of a union of two sets; the\n"
@@ -1678,7 +1699,7 @@ msgstr ""
 #. §1: `Aᶜ`
 #. §2: `A`
 #. §3: `apply Subset.antisymm`
-#: Game/Levels/Comp/L04compcomp.lean:69
+#: Game/Levels/Comp/L04compcomp.lean:72
 msgid "In this level, your goal is §0--that is, the complement of §1 is equal to §2.\n"
 "So §3 is a good way to start."
 msgstr ""
@@ -1699,9 +1720,22 @@ msgid "In this proof, we'll need a new proof technique: proof by cases.  And we'
 "tactic to implement that technique in Lean: §0."
 msgstr ""
 
+#. §0: `h2 : x ∉ B`
+#. §1: `h2 : ¬x ∈ B`
+#. §2: `¬A ⊆ B`
+#. §3: `h3 : A ⊆ B`
+#. §4: `by_contra h3`
+#: Game/Levels/Comp/L01contra.lean:68
+msgid "In this theorem, the hypothesis §0 is shorthand for §1,\n"
+"and your goal is §2.  To use proof by contradiction\n"
+"in this proof, you must begin by introducing the assumption §3.  To do that, type\n"
+"§4."
+msgstr ""
+
 #: Game/Levels/FamCombo.lean:17
 msgid "In this world we combine family unions and intersections with each other, and with complements.\n"
-"This level contains some of the hardest proofs in the game!"
+"This level contains some of the hardest proofs in the game, but you can solve them by applying\n"
+"what you've learned so far.  Good luck!"
 msgstr ""
 
 #: Game/Levels/Combo.lean:14
@@ -1806,9 +1840,11 @@ msgstr ""
 #. §1: `«{h3}»`
 #. §2: `h2`
 #. §3: `«{h4}»`
+#. §4: `exact h2 «{h4}»`
 #: Game/Levels/Subset/L04imp.lean:68
 msgid "Just as you were able to apply §0 to §1 in the last step,\n"
-"you can now apply §2 to §3 to prove the goal."
+"you can now apply §2 to §3 to prove the goal.  In other words, §4\n"
+"will close the goal."
 msgstr ""
 
 #. §0: `mem_sInter`
@@ -1846,9 +1882,9 @@ msgstr ""
 #. §1: $U$
 #. §2: $A$
 #. §3: $U$
-#. §4: $x ∈ A$
+#. §4: $x \\in A$
 #. §5: $x \\in A$
-#: Game/Levels/Subset/L01exact.lean:46
+#: Game/Levels/Subset/L01exact.lean:47
 msgid "Let §0 be an object in the universe §1, and let §2 be a set whose elements\n"
 "come from §3.  Suppose that §4.  Then §5."
 msgstr ""
@@ -1929,7 +1965,7 @@ msgstr ""
 #. §1: `have`
 #. §2: `x ∈ B`
 #. §3: `h2 : x ∉ B`
-#: Game/Levels/Comp/L01contra.lean:67
+#: Game/Levels/Comp/L01contra.lean:73
 msgid "Notice that the goal is now §0.  To achieve that goal,\n"
 "you must prove contradictory statements.  You can do that by\n"
 "using §1 to assert §2, which will contradict §3."
@@ -2015,6 +2051,12 @@ msgid "Now the assumption §0 is an \"or\" statement.  The easiest way to use su
 "§1."
 msgstr ""
 
+#. §0: `mem_compl_iff`
+#. §1: `«{h1}»`
+#: Game/Levels/Comp/L04compcomp.lean:78
+msgid "Now use the theorem §0 to write out the definition of complement in §1."
+msgstr ""
+
 #. §0: `have`
 #. §1: `«{x}» ∈ A ∪ C`
 #. §2: `have hAC : «{x}» ∈ A ∪ C`
@@ -2046,11 +2088,6 @@ msgstr ""
 #: Game/Levels/FamCombo/L02compinter.lean:33
 #: Game/Levels/FamCombo/L02compinter.lean:41
 msgid "Now what statement would you like to contradict to complete the proof?"
-msgstr ""
-
-#. §0: `«{h1}»`
-#: Game/Levels/Comp/L04compcomp.lean:75
-msgid "Now write out the definition of complement in §0."
 msgstr ""
 
 #. §0: `Exists.intro`
@@ -2125,10 +2162,10 @@ msgstr ""
 #. §1: `¬«{x}» ∉ A`
 #. §2: `¬¬«{x}» ∈ A`
 #. §3: `«{x}» ∈ A`
-#. §4: `push_neg`
+#. §4: `push Not`
 #. §5: `«{h1}»`
-#. §6: `push_neg at «{h1}»`
-#: Game/Levels/Comp/L04compcomp.lean:80
+#. §6: `push Not at «{h1}»`
+#: Game/Levels/Comp/L04compcomp.lean:84
 msgid "Now §0 says §1, which means §2.  Of course, this can be simplified to\n"
 "§3.  To perform this simplification, you'll need a new tactic, §4.  To simplify\n"
 "the assumption §5, write §6."
@@ -2244,6 +2281,15 @@ msgstr ""
 #: Game/Levels/FamUnion/L01proveexists.lean:58
 msgid "Recall that §0 is a proof of §1.\n"
 "So start your proof with §2."
+msgstr ""
+
+#. §0: `«{h2}» : «{x}» ∉ B`
+#. §1: `«{h2}» : «{x}» ∈ B → False`
+#. §2: `«{h2}» «{h4}»`
+#. §3: `False`
+#: Game/Levels/Comp/L03compsub.lean:67
+msgid "Recall that §0 means §1, so\n"
+"§2 is a proof of §3."
 msgstr ""
 
 #. §0: `∃ t ∈ F, «{x}» ∈ t`
@@ -2535,7 +2581,7 @@ msgstr ""
 #. §1: $B \\subseteq C$
 #. §2: $A \\subseteq C$
 #: Game/Levels/Subset/L06subtrans.lean:27
-#: Game/Levels/Comp/L01contra.lean:61
+#: Game/Levels/Comp/L01contra.lean:66
 #: Game/Levels/Inter/L01and.lean:42
 #: Game/Levels/Inter/L04proveand.lean:27
 #: Game/Levels/Inter/L05subint.lean:18
@@ -2622,7 +2668,7 @@ msgstr ""
 
 #. §0: $A$
 #. §1: $(A^c)^c = A$
-#: Game/Levels/Comp/L04compcomp.lean:67
+#: Game/Levels/Comp/L04compcomp.lean:70
 msgid "Suppose §0 is a set.  Then §1."
 msgstr ""
 
@@ -2664,9 +2710,13 @@ msgstr ""
 #. §0: `«{h1}»`
 #. §1: `«{x}» ∉ Aᶜ`
 #. §2: `¬«{x}» ∈ Aᶜ`
-#: Game/Levels/Comp/L04compcomp.lean:77
-msgid "The assumption §0 now says §1, which means §2.  It will be helpful to\n"
-"write out the definition of complement again in this assumption."
+#. §3: `mem_compl_iff`
+#. §4: `«{x}» ∈ Aᶜ`
+#. §5: `«{h1}»`
+#: Game/Levels/Comp/L04compcomp.lean:80
+msgid "The assumption §0 now says §1.  Since this means §2, you can apply\n"
+"the theorem §3 again to write out the definition of the statement §4\n"
+"that appears inside §5."
 msgstr ""
 
 #: Game/Levels/Subset/L01exact.lean:11
@@ -2707,6 +2757,11 @@ msgid "The last two steps could have been combined into one step.  In general, i
 "if you have §9 and §10, then §11 is a proof of §12."
 msgstr ""
 
+#: Game/Levels/Combo/L01compunion.lean:34
+msgid "The most efficient way to do this proof is to write out the meanings of all set theory\n"
+"notation first."
+msgstr ""
+
 #. §0: `rfl`
 #. §1: `=`
 #. §2: `↔`
@@ -2743,7 +2798,7 @@ msgid "The proof in this level illustrates how previously proven theorems can be
 "set §3 and §4 as goals to be proven."
 msgstr ""
 
-#: Game/Levels/Comp/L04compcomp.lean:85
+#: Game/Levels/Comp/L04compcomp.lean:89
 msgid "The proof of the second goal is similar."
 msgstr ""
 
@@ -2787,7 +2842,10 @@ msgstr ""
 #. §0: `Subset.trans`
 #: Game/Levels/Subset/L06subtrans.lean:39
 msgid "The theorem you have proven in this level shows that the subset relation has\n"
-"a property called *transitivity*.  We have given the theorem the name §0."
+"a property called *transitivity*.  We have given the theorem the name §0.\n"
+"\n"
+"You’ve finished Subset World! Click \"Home\" to return to the world map, then\n"
+"click on \"Complement World\" to continue."
 msgstr ""
 
 #. §0: `compl_subset_compl_of_subset «{h1}»`
@@ -2796,15 +2854,15 @@ msgid "The theorem §0 doesn't prove the goal,\n"
 "but it comes close.  Do you see what assertion it will justify?"
 msgstr ""
 
-#. §0: `push_neg`
-#. §1: `push_neg`
-#. §2: `push_neg at h`
+#. §0: `push Not`
+#. §1: `push Not`
+#. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push_neg`
+#. §5: `push Not`
 #. §6: `apply`
 #. §7: `compl_compl`
-#: Game/Levels/Comp/L04compcomp.lean:97
+#: Game/Levels/Comp/L04compcomp.lean:101
 msgid "The §0 tactic can reexpress a number of different kinds of negative statements as\n"
 "equivalent positive statements; use\n"
 "§1 to reexpress a negative goal, and §2 to reexpress a negative assumption §3.\n"
@@ -2823,7 +2881,7 @@ msgstr ""
 #. §4: `rw`
 #. §5: `rewrite`
 #. §6: `compl_subset_compl_of_subset`
-#: Game/Levels/Comp/L03compsub.lean:71
+#: Game/Levels/Comp/L03compsub.lean:73
 msgid "The §0 tactic is often useful for writing out definitions.  For more information about\n"
 "how it works, click on §1 in the list of tactics on the right.  You can also use §2\n"
 "instead of §3.  (There is actually a small difference between the tactics §4 and\n"
@@ -2855,8 +2913,8 @@ msgid "The §0 tactic is smart enough to figure out some things on its own.  If 
 "will figure out that in this case, §8 has to be applied to §9 and §10."
 msgstr ""
 
-#. §0: `push_neg`
-#: Game/Levels/Comp/L04compcomp.lean:88
+#. §0: `push Not`
+#: Game/Levels/Comp/L04compcomp.lean:92
 msgid "There are two ways to complete the proof now.  Since your goal is a negative statement,\n"
 "one natural strategy to use would be proof by contradiction.  A second possibility is to\n"
 "imitate the approach in the first half: write out the meaning of complement again in the goal,\n"
@@ -2876,12 +2934,20 @@ msgid "There is another tactic you could have used to complete this proof.  Inst
 "complete the proof on its own--and in this case, it would have succeeded!"
 msgstr ""
 
-#. §0: `push_neg`
+#. §0: `push Not`
+#. §1: `x ∉ A ∪ B`
+#. §2: `¬x ∈ A ∪ B`
+#. §3: `mem_union`
+#. §4: `¬(x ∈ A ∨ x ∈ B)`
 #: Game/Levels/Combo/L01compunion.lean:13
 msgid "There is more than one way to do the proof in this level.  Since the proof involves complements of\n"
 "sets, negative statements will arise in the course of the proof.  This suggests two possible techniques.\n"
 "You may be able to use the §0 tactic to reexpress some negative statements as equivalent\n"
-"positive statements.  And you may find proof by contradiction useful."
+"positive statements.  And you may find proof by contradiction useful.\n"
+"\n"
+"One more hint:  A statement of the form §1 may appear at some point in the proof.\n"
+"Remember that this means §2, so you can use the theorem §3 to rewrite it\n"
+"as §4."
 msgstr ""
 
 #. §0: `exact`
@@ -3027,7 +3093,12 @@ msgstr ""
 #. §4: `\\not`
 #. §5: `¬P`
 #. §6: `P`
-#. §7: `by_contra`
+#. §7: `¬P`
+#. §8: `P → False`
+#. §9: `False`
+#. §10: `¬P`
+#. §11: `P`
+#. §12: `by_contra`
 #: Game/Levels/Comp/L01contra.lean:13
 msgid "To work with complements, we'll need to understand negative statements--that is, statements\n"
 "that say that something is *not* the case.\n"
@@ -3035,10 +3106,14 @@ msgid "To work with complements, we'll need to understand negative statements--t
 "If §0 is a statement, then §1 means \"it is not the case that §2\".  To enter the symbol\n"
 "§3, type §4.\n"
 "\n"
+"Lean treats §5 as meaning \"if §6 were true, then that would lead to a contradiction\".\n"
+"More formally, Lean interprets §7 as meaning §8, where §9 represents a statement\n"
+"that is false.\n"
+"\n"
 "A common method of proving a negative statement is *proof by\n"
-"contradiction*: to prove a statement of the form §5, you can assume that §6 is true\n"
+"contradiction*: to prove a statement of the form §10, you can assume that §11 is true\n"
 "and then show that this assumption leads to a contradiction.  The tactic to use for this\n"
-"kind of proof is §7."
+"kind of proof is §12."
 msgstr ""
 
 #. §0: `P`
@@ -3353,20 +3428,6 @@ msgstr ""
 msgid "You can separate out the first half of §0 with §1."
 msgstr ""
 
-#. §0: `h2 : x ∉ B`
-#. §1: `h2 : ¬x ∈ B`
-#. §2: `x ∈ B`
-#. §3: `x ∈ B → False`
-#. §4: `«{h4}» : x ∈ B`
-#. §5: `exact h2 «{h4}»`
-#: Game/Levels/Comp/L01contra.lean:72
-msgid "You can think of §0 (which is shorthand for §1)\n"
-"as meaning \"if §2 were true, then that would lead to a contradiction\"--in other\n"
-"words, §3.\n"
-"Applying this to your new assumption §4 will give the contradiction\n"
-"you need.  In other words, §5 will close the goal."
-msgstr ""
-
 #. §0: `by_contra`
 #. §1: `¬`
 #. §2: `by_contra`
@@ -3375,18 +3436,25 @@ msgstr ""
 #. §5: `h1 : P`
 #. §6: `h2 : ¬P`
 #. §7: `P`
-#. §8: `exact h2 h1`
-#. §9: `exact h1 h2`
-#: Game/Levels/Comp/L01contra.lean:79
+#. §8: `h2 : ¬P`
+#. §9: `h2 : P → False`
+#. §10: `h2`
+#. §11: `h1`
+#. §12: `False`
+#. §13: `exact h2 h1`
+#. §14: `exact h1 h2`
+#: Game/Levels/Comp/L01contra.lean:84
 msgid "You can use the §0 tactic in any proof to assume the\n"
 "opposite of your goal.  But it is most useful when the goal\n"
 "starts with the symbol §1.  After using the §2 tactic,\n"
 "your goal will be §3.\n"
 "\n"
-"To complete a proof by contradiction, you must prove contradictory statements.\n"
-"If your goal is §4 and you have assumptions §5 and §6, for\n"
-"some statement §7, then §8 will close the goal.  Note that §9 won't\n"
-"work; you must list the negative statement first to establish a contradiction."
+"To complete a proof by contradiction, you must prove §4, which you can\n"
+"do by proving contradictory statements.  If you have assumptions §5 and\n"
+"§6, for some statement §7, then since §8 means §9,\n"
+"you can apply §10 to §11 to prove §12.  In other words,\n"
+"§13 will close the goal.  Note that §14 won't work; you must\n"
+"list the negative statement first to establish a contradiction."
 msgstr ""
 
 #. §0: `have`
@@ -3544,7 +3612,7 @@ msgstr ""
 
 #. §0: `Aᶜᶜ ⊆ A`
 #. §1: `A ⊆ Aᶜᶜ`
-#: Game/Levels/Comp/L04compcomp.lean:72
+#: Game/Levels/Comp/L04compcomp.lean:75
 #: Game/Levels/Inter/L05subint.lean:34
 msgid "Your immediate goal now is to prove that §0.  Once you close that goal,\n"
 "you'll be asked to prove the second goal, §1."
@@ -3564,7 +3632,7 @@ msgstr ""
 
 #. §0: `«{h3}» h1`
 #. §1: `x ∈ B`
-#: Game/Levels/Comp/L01contra.lean:70
+#: Game/Levels/Comp/L01contra.lean:76
 msgid "§0 is a proof of §1."
 msgstr ""
 
@@ -3622,12 +3690,12 @@ msgstr ""
 #. §2: `¬`
 #. §3: `\\not`
 #. §4: `¬P`
-#. §5: `push_neg`
+#. §5: `push Not`
 #. §6: `by_contra h`
 #. §7: `h : P`
 #. §8: `False`
 #. §9: `h : ¬P`
-#. §10: `push_neg at h`
+#. §10: `push Not at h`
 #. §11: `¬P`
 #. §12: `P → False`
 #. §13: `hP : P`
@@ -3635,7 +3703,7 @@ msgstr ""
 #. §15: `False`
 #. §16: `False`
 #. §17: `exact h hP`
-#: Game/Levels/Comp/L01contra.lean:41
+#: Game/Levels/Comp/L01contra.lean:46
 msgid "§0 means \"it is not the case that §1\".  To enter the symbol §2,\n"
 "type §3.\n"
 "\n"
@@ -3803,9 +3871,16 @@ msgstr ""
 #. §3: `∈`
 #. §4: `\\mem`
 #. §5: `\\in`
+#. §6: `x ∉ A`
+#. §7: `x`
+#. §8: `A`
+#. §9: `∉`
+#. §10: `\\notin`
+#. §11: `\\inn`
 #: Game/Levels/Subset/L01exact.lean:40
 msgid "§0 means that §1 is an element of §2.  To enter the symbol §3, type\n"
-"§4 or §5."
+"§4 or §5.  §6 means that §7 is not an element of §8.  To enter the\n"
+"symbol §9, type §10 or §11."
 msgstr ""
 
 #. §0: `rewrite [compl_compl A] at «{h2}»`

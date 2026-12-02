@@ -40,4 +40,7 @@ Conclusion
 "
 The theorem you have proven in this level shows that the subset relation has
 a property called *transitivity*.  We have given the theorem the name `Subset.trans`.
+
+You’ve finished Subset World! Click \"Home\" to return to the world map, then
+click on \"Complement World\" to continue.
 "

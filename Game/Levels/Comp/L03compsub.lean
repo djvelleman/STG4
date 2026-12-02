@@ -64,6 +64,8 @@ Statement compl_subset_compl_of_subset {A B : Set U} (h1 : A ⊆ B) : Bᶜ ⊆ A
   Hint (hidden := true) "This should remind you of the first level of this world.  To get a contradiction,
   try to contradict `{h2} : {x} ∉ B`."
   have h4 : x ∈ B := h1 h3
+  Hint (hidden := true) "Recall that `{h2} : {x} ∉ B` means `{h2} : {x} ∈ B → False`, so
+  `{h2} {h4}` is a proof of `False`."
   exact h2 h4
 
 NewHiddenTactic rw

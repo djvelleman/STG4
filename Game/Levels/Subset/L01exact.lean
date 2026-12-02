@@ -38,13 +38,14 @@ TacticDoc exact
 NewTactic exact
 
 /-- `x ∈ A` means that `x` is an element of `A`.  To enter the symbol `∈`, type
-`\mem` or `\in`. -/
+`\mem` or `\in`.  `x ∉ A` means that `x` is not an element of `A`.  To enter the
+symbol `∉`, type `\notin` or `\inn`. -/
 DefinitionDoc elt as "∈"
 
 NewDefinition elt
 
 /-- Let $x$ be an object in the universe $U$, and let $A$ be a set whose elements
-come from $U$.  Suppose that $x ∈ A$.  Then $x \in A$. -/
+come from $U$.  Suppose that $x \in A$.  Then $x \in A$. -/
 Statement (x : U) (A : Set U) (h : x ∈ A) : x ∈ A := by
   Hint "In order to complete this proof, type `exact h` in the text box
   under the goal and click on \"Execute\" or hit the \"Return\" or \"Enter\" key."

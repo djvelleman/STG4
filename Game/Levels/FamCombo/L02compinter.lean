@@ -40,14 +40,14 @@ Statement (F : Set (Set U)) : (⋂₀ F)ᶜ = ⋃₀ {s | sᶜ ∈ F} := by
     by_contra h4
     Hint "Now what statement would you like to contradict to complete the proof?"
   rewrite [mem_sInter] at h1
-  push_neg at h1
+  push Not at h1
   obtain ⟨t, ht⟩ := h1
   use tᶜ
   rewrite [mem_setOf, compl_compl, mem_compl_iff]
   exact ht
   intro h1
   rewrite [mem_compl_iff, mem_sInter]
-  push_neg
+  push Not
   rewrite [mem_sUnion] at h1
   obtain ⟨u, hu⟩ := h1
   use uᶜ
@@ -55,5 +55,5 @@ Statement (F : Set (Set U)) : (⋂₀ F)ᶜ = ⋃₀ {s | sᶜ ∈ F} := by
   rewrite [mem_setOf] at hu
   exact hu.left
   rewrite [mem_compl_iff]
-  push_neg
+  push Not
   exact hu.right

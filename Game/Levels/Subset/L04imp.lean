@@ -66,7 +66,8 @@ Statement {x : U} {A B C : Set U} (h1 : A ⊆ B) (h2 : x ∈ B → x ∈ C) : x 
   to justify asserting `x ∈ B`, using the `have` tactic."
   have h4 : x ∈ B := h1 h3
   Hint (strict := true) "Just as you were able to apply `h1` to `{h3}` in the last step,
-  you can now apply `h2` to `{h4}` to prove the goal."
+  you can now apply `h2` to `{h4}` to prove the goal.  In other words, `exact h2 {h4}`
+  will close the goal."
   exact h2 h4
 
 Conclusion

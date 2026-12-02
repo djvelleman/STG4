@@ -33,7 +33,8 @@ TheoremDoc STG4.compl_inter as "compl_inter" in "ᶜ"
 /-- For any sets $A$ and $B$, $(A \cap B)^c = A^c \cup B^c$. -/
 Statement compl_inter (A B : Set U) : (A ∩ B)ᶜ = Aᶜ ∪ Bᶜ := by
   rewrite [← compl_compl (Aᶜ ∪ Bᶜ)]
-  Hint "Do you see how you can now use the theorem from the previous level?"
+  Hint "Do you see how you can now use the theorem `compl_union`, which you proved
+  in the previous level?"
   rewrite [compl_union]
   rewrite [compl_compl, compl_compl]
   rfl

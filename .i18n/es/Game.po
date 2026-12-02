@@ -720,12 +720,12 @@ msgstr ""
 #. §2: `¬`
 #. §3: `\\not`
 #. §4: `¬P`
-#. §5: `push_neg`
+#. §5: `push Not`
 #. §6: `by_contra h`
 #. §7: `h : P`
 #. §8: `False`
 #. §9: `h : ¬P`
-#. §10: `push_neg at h`
+#. §10: `push Not at h`
 #. §11: `¬P`
 #. §12: `P → False`
 #. §13: `hP : P`
@@ -1256,11 +1256,11 @@ msgstr ""
 msgid "Suppose §0 and §1.  Then §2."
 msgstr "Supongamos §0 y §1.  Entonces §2."
 
-#. §0: `push_neg`
+#. §0: `push Not`
 #. §1: `h`
-#. §2: `push_neg at h`
+#. §2: `push Not at h`
 #. §3: `h`
-#. §4: `push_neg`
+#. §4: `push Not`
 #. §5: `¬¬P`
 #. §6: `P`
 #. §7: `¬(P ∨ Q)`
@@ -2135,9 +2135,9 @@ msgstr ""
 #. §1: `¬«{x}» ∉ A`
 #. §2: `¬¬«{x}» ∈ A`
 #. §3: `«{x}» ∈ A`
-#. §4: `push_neg`
+#. §4: `push Not`
 #. §5: `«{h1}»`
-#. §6: `push_neg at «{h1}»`
+#. §6: `push Not at «{h1}»`
 #: Game.Levels.Comp.L04compcomp
 msgid ""
 "Now §0 says §1, which means §2.  Of course, this can be simplified to\n"
@@ -2749,12 +2749,12 @@ msgstr ""
 "nivel, eso te dejará con dos objetivos: §1 y §2.  Afortunadamente, puedes "
 "probar *ambos* estos enunciados utilizando el teorema §3 del último nivel."
 
-#. §0: `push_neg`
-#. §1: `push_neg`
-#. §2: `push_neg at h`
+#. §0: `push Not`
+#. §1: `push Not`
+#. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push_neg`
+#. §5: `push Not`
 #. §6: `apply`
 #. §7: `compl_compl`
 #: Game.Levels.Comp.L04compcomp
@@ -3097,7 +3097,7 @@ msgstr "Complementario de la unión de una familia"
 
 #. §0: `compl_union`
 #. §1: `compl_union`
-#. §2: `push_neg`
+#. §2: `push Not`
 #: Game.Levels.FamCombo.L01compunion
 msgid ""
 "In this level you'll prove a generalization of the theorem §0 that you proved"
@@ -3408,7 +3408,7 @@ msgstr ""
 "demostración por casos. Y necesitaremos una nueva táctica para implementar "
 "esa técnica en Lean: §0."
 
-#. §0: `push_neg`
+#. §0: `push Not`
 #: Game.Levels.Comp.L04compcomp
 msgid ""
 "There are two ways to complete the proof now.  Since your goal is a negative s"
@@ -4401,7 +4401,7 @@ msgstr ""
 #. §14: `A ⊆ B`
 #. §15: `B ⊆ A`
 #. §16: `apply Subset.antisymm`
-#. §17: `push_neg`
+#. §17: `push Not`
 #: Game.Levels.Comp.L04compcomp
 msgid ""
 "How do we prove that two sets §0 and §1 are equal?  One way to do it is to use"
@@ -4445,7 +4445,7 @@ msgstr ""
 "\n"
 "Este nivel también introduce otra nueva táctica, §17."
 
-#. §0: `push_neg`
+#. §0: `push Not`
 #: Game.Levels.Combo.L01compunion
 msgid ""
 "There is more than one way to do the proof in this level.  Since the proof inv"

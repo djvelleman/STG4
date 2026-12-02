@@ -33,7 +33,7 @@ Statement (F G : Set (Set U)) : (⋃₀ F) ∩ (⋃₀ G)ᶜ ⊆ ⋃₀ (F ∩ G
   by_contra h2
   have h1r := h1.right
   rewrite [mem_compl_iff, mem_sUnion] at h1r
-  push_neg at h1r
+  push Not at h1r
   have hnt := h1r t h2
   exact hnt ht.right
   exact ht.right

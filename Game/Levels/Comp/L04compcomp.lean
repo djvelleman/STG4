@@ -26,7 +26,7 @@ proofs of `A ⊆ B` and `B ⊆ A`.  So it will set those *two* statements as goa
 If your goal says that two sets are equal, a good way to begin is with
 `apply Subset.antisymm`.  (Later we'll see a second approach to proving sets are equal.)
 
-This level also introduces another new tactic, `push_neg`.
+This level also introduces another new tactic, `push Not`.
 "
 
 /-- You can use the `apply` tactic to work backwards from the goal.  Suppose you think that you
@@ -37,10 +37,10 @@ with a proof of some statement `P` to which the theorem `t` must be applied.  Th
 establish the goal, then `apply t` will set all of the needed proofs as goals. -/
 TacticDoc apply
 
-/-- If your goal is a negative statement, then the tactic `push_neg` will try to reexpress it as
+/-- If your goal is a negative statement, then the tactic `push Not` will try to reexpress it as
 an equivalent positive statement.  Similarly, if an assumption `h` is a negative
-statement, then `push_neg at h` will try to reexpress `h`.  Here are some examples of
-reexpressions performed by the `push_neg` tactic:
+statement, then `push Not at h` will try to reexpress `h`.  Here are some examples of
+reexpressions performed by the `push Not` tactic:
 
 * `¬¬P` is converted to `P`.
 * `¬(P ∨ Q)` is converted to `¬P ∧ ¬Q`.
@@ -48,10 +48,13 @@ reexpressions performed by the `push_neg` tactic:
 * `¬(P → Q)` is converted to `P ∧ ¬Q`.
 * `¬∀ x, P x` is converted to `∃ x, ¬P x`.
 * `¬∃ x, P x` is converted to `∀ x, ¬P x`.
--/
-TacticDoc push_neg
 
-NewTactic apply push_neg
+(`push` can be used with some operators other than `Not`, but in this game
+we only use it with `Not`.)
+-/
+TacticDoc push
+
+NewTactic apply push
 
 TheoremTab "⊆"
 
@@ -72,15 +75,16 @@ Statement compl_compl (A : Set U) : Aᶜᶜ = A := by
   Hint "Your immediate goal now is to prove that `Aᶜᶜ ⊆ A`.  Once you close that goal,
   you'll be asked to prove the second goal, `A ⊆ Aᶜᶜ`."
   intro x h1
-  Hint "Now write out the definition of complement in `{h1}`."
+  Hint "Now use the theorem `mem_compl_iff` to write out the definition of complement in `{h1}`."
   rewrite [mem_compl_iff] at h1
-  Hint "The assumption `{h1}` now says `{x} ∉ Aᶜ`, which means `¬{x} ∈ Aᶜ`.  It will be helpful to
-  write out the definition of complement again in this assumption."
+  Hint "The assumption `{h1}` now says `{x} ∉ Aᶜ`.  Since this means `¬{x} ∈ Aᶜ`, you can apply
+  the theorem `mem_compl_iff` again to write out the definition of the statement `{x} ∈ Aᶜ`
+  that appears inside `{h1}`."
   rewrite [mem_compl_iff] at h1
   Hint "Now `{h1}` says `¬{x} ∉ A`, which means `¬¬{x} ∈ A`.  Of course, this can be simplified to
-  `{x} ∈ A`.  To perform this simplification, you'll need a new tactic, `push_neg`.  To simplify
-  the assumption `{h1}`, write `push_neg at {h1}`."
-  push_neg at h1
+  `{x} ∈ A`.  To perform this simplification, you'll need a new tactic, `push Not`.  To simplify
+  the assumption `{h1}`, write `push Not at {h1}`."
+  push Not at h1
   exact h1
   Hint "The proof of the second goal is similar."
   intro x h1
@@ -88,20 +92,20 @@ Statement compl_compl (A : Set U) : Aᶜᶜ = A := by
   Hint "There are two ways to complete the proof now.  Since your goal is a negative statement,
   one natural strategy to use would be proof by contradiction.  A second possibility is to
   imitate the approach in the first half: write out the meaning of complement again in the goal,
-  and then use the `push_neg` tactic to simplify the resulting double-negative goal.  Either
+  and then use the `push Not` tactic to simplify the resulting double-negative goal.  Either
   approach will work."
   rewrite [mem_compl_iff]
-  push_neg
+  push Not
   exact h1
 
 Conclusion
 "
-The `push_neg` tactic can reexpress a number of different kinds of negative statements as
+The `push Not` tactic can reexpress a number of different kinds of negative statements as
 equivalent positive statements; use
-`push_neg` to reexpress a negative goal, and `push_neg at h` to reexpress a negative assumption `h`.
+`push Not` to reexpress a negative goal, and `push Not at h` to reexpress a negative assumption `h`.
 We'll see many more uses of the `apply` tactic in this game.
 For more details about the use of these tactics,
-click on `push_neg` or `apply` under the list of tactics on the right.
+click on `push Not` or `apply` under the list of tactics on the right.
 
 We have given this theorem the name `compl_compl`.  Both this theorem and the one in the previous
 level will be useful in the next level.

@@ -24,7 +24,7 @@ you simply write `h1` followed by `h2`, with a space between them.  Thus, in
 this situation, `h1 h2` is a proof of `x ∈ B`.
 
 See if you can use this to complete this level.  If you need a hint, click on
-\"Show more help!\".
+\"Next hint\".
 "
 
 /-- `A ⊆ B` means that `A` is a subset of `B`.  To enter the symbol `⊆`,

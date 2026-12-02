@@ -18,7 +18,7 @@ in Combination World.  That theorem was about the complement of a union of two s
 theorem in this level is about the complement of a union of a family of sets.
 
 As in the case of `compl_union`, you have a choice about how to deal with the negations that
-arise when you write out the meaning of complement.  You can use the `push_neg` tactic to
+arise when you write out the meaning of complement.  You can use the `push Not` tactic to
 reexpress negative statements, or you can use proof by contradiction.
 "
 
@@ -38,10 +38,10 @@ Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
     fill in the blank with a proof of `{x} ∈ ⋃₀ F`.  That means the tactic `apply {h1}` will
     set your goal to be `{x} ∈ ⋃₀ F`."
   rewrite [mem_sUnion] at h1
-  push_neg at h1
+  push Not at h1
   have h3 := h1 tᶜ h2
   rewrite [mem_compl_iff] at h3
-  push_neg at h3
+  push Not at h3
   exact h3
   intro h1
   rewrite [mem_sInter] at h1
@@ -59,7 +59,7 @@ Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
     with the proof of your original goal.  For further details, click on `have` in the list of tactics
     on the right."
   rewrite [mem_sUnion]
-  push_neg
+  push Not
   intro t h2
   Hint (strict := true) "What set can you apply `{h1}` to?"
   have h3 := h1 tᶜ

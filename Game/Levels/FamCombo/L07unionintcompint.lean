@@ -24,7 +24,7 @@ Statement (F G : Set (Set U)) : (⋃₀ F) ∩ (⋂₀ G)ᶜ ⊆ ⋃₀ {s | ∃
   rewrite [mem_sUnion] at h1l
   obtain ⟨u, hu⟩ := h1l
   rewrite [mem_compl_iff, mem_sInter] at h1r
-  push_neg at h1r
+  push Not at h1r
   obtain ⟨v, hv⟩ := h1r
   rewrite [mem_sUnion]
   use u ∩ vᶜ

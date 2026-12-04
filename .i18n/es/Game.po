@@ -1206,7 +1206,7 @@ msgstr ""
 #. §3: `compl_inter B C`
 #. §4: `(B ∩ C)ᶜ = Bᶜ ∪ Cᶜ`
 #. §5: `compl_inter Aᶜ (B ∩ C)ᶜ`
-#. §6: `(Aᶜ ∩ (B ∩ C)ᶜ)ᶜ = Aᶝᶜ ∪ (B ∩ C)ᶜᶜ`
+#. §6: `(Aᶜ ∩ (B ∩ C)ᶜ)ᶜ = Aᶜᶜ ∪ (B ∩ C)ᶜᶜ`
 #. §7: `rewrite [compl_inter]`
 #. §8: `compl_inter`
 #: Game.Levels.Combo.L04union_distrib_inter

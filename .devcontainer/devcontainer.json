@@ -23,9 +23,6 @@
   },
 
   "remoteUser": "node",
-  "containerUser": "node",
-
-  "runArgs": ["--cap-drop=ALL", "--security-opt=no-new-privileges:true"],
 
   // the game server, see `start-server.sh`
   "forwardPorts": [3000],
@@ -33,6 +30,6 @@
     "3000": { "label": "Game", "onAutoForward": "openBrowserOnce" }
   },
   // builds the game, see `post-create.sh`
-  "postCreateCommand": ".devcontainer/post-create.sh",
-  "postAttachCommand": ".devcontainer/start-server.sh"
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "postAttachCommand": "bash .devcontainer/start-server.sh"
 }

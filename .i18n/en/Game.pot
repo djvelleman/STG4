@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03\n"
+"POT-Creation-Date: 2026-12-19\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -432,17 +432,6 @@ msgstr ""
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `inter_assoc A B C`
-#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
-#. §5: `Set.inter_assoc`
-#: Game/Levels/Inter/L08inter_assoc.lean:24
-msgid "For any sets §0, §1, and §2, §3 is a proof of the\n"
-"statement §4.  Im Mathlib, the name of this theorem is §5."
-msgstr ""
-
-#. §0: `A`
-#. §1: `B`
-#. §2: `C`
 #. §3: `inter_distrib_left A B C`
 #. §4: `A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)`
 #. §5: `Set.inter_distrib_left`
@@ -456,9 +445,10 @@ msgstr ""
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `union_assoc A B C`
-#. §4: `(A ∪ B) ∪ C = A ∪ (B ∪ C)`
-#. §5: `Set.union_assoc`
+#. §3: `inter_assoc A B C`
+#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
+#. §5: `Set.inter_assoc`
+#: Game/Levels/Inter/L08inter_assoc.lean:24
 #: Game/Levels/Union/L06union_assoc.lean:27
 msgid "For any sets §0, §1, and §2, §3 is a proof of the\n"
 "statement §4.  In Mathlib, the name of this theorem is §5."
@@ -1734,7 +1724,7 @@ msgstr ""
 
 #: Game/Levels/FamCombo.lean:17
 msgid "In this world we combine family unions and intersections with each other, and with complements.\n"
-"This level contains some of the hardest proofs in the game, but you can solve them by applying\n"
+"This world contains some of the hardest proofs in the game, but you can solve them by applying\n"
 "what you've learned so far.  Good luck!"
 msgstr ""
 
@@ -2863,7 +2853,7 @@ msgstr ""
 #. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push Not`
+#. §5: `push`
 #. §6: `apply`
 #. §7: `compl_compl`
 #: Game/Levels/Comp/L04compcomp.lean:101

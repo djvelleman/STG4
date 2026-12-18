@@ -1869,20 +1869,6 @@ msgstr ""
 "La demostración en este nivel es muy fácil.\n"
 "  Como §0 y §1 son iguales por definición, §2 cerrará el objetivo."
 
-#. §0: `A`
-#. §1: `B`
-#. §2: `C`
-#. §3: `inter_assoc A B C`
-#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
-#. §5: `Set.inter_assoc`
-#: Game.Levels.Inter.L08inter_assoc
-msgid ""
-"For any sets §0, §1, and §2, §3 is a proof of the\n"
-"statement §4.  Im Mathlib, the name of this theorem is §5."
-msgstr ""
-"Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba de §4. En Mathlib,"
-" el nombre de este teorema es §5."
-
 #. §0: `«{h2}»`
 #: Game.Levels.FamInter.L06eltwiseunion
 msgid ""
@@ -2754,7 +2740,7 @@ msgstr ""
 #. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push Not`
+#. §5: `push`
 #. §6: `apply`
 #. §7: `compl_compl`
 #: Game.Levels.Comp.L04compcomp
@@ -3372,15 +3358,16 @@ msgstr " Intenta §0 o §1."
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `union_assoc A B C`
-#. §4: `(A ∪ B) ∪ C = A ∪ (B ∪ C)`
-#. §5: `Set.union_assoc`
+#. §3: `inter_assoc A B C`
+#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
+#. §5: `Set.inter_assoc`
+#: Game.Levels.Inter.L08inter_assoc
 #: Game.Levels.Union.L06union_assoc
 msgid ""
 "For any sets §0, §1, and §2, §3 is a proof of the\n"
 "statement §4.  In Mathlib, the name of this theorem is §5."
 msgstr ""
-" Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba del enunciado §4."
+"Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba del enunciado §4."
 " En Mathlib, el nombre de este teorema es §5."
 
 #. §0: `«{h1}»`
@@ -4881,11 +4868,13 @@ msgstr ""
 msgid ""
 "In this world we combine family unions and intersections with each other, and "
 "with complements.\n"
-"This level contains some of the hardest proofs in the game!"
+"This world contains some of the hardest proofs in the game, but you can solve them by applying\n"
+"what you've learned so far.  Good luck!"
 msgstr ""
-" En este mundo combinamos uniones e intersecciones de familias entre sí y con"
+"En este mundo combinamos uniones e intersecciones de familias entre sí y con"
 " complementos.\n"
-"Este nivel contiene algunas de las pruebas más difíciles del juego!"
+"Aquí encontrarás algunas de las demostraciones más difíciles del juego, pero "
+"podrás completarlas aplicando lo que has aprendido hasta ahora. ¡Buena suerte!"
 
 #: Game.Levels.FamCombo
 msgid "Family Combination World"

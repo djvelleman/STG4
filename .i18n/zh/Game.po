@@ -1,8 +1,8 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03\n"
-"PO-Revision-Date: 2026-12-03 12:14+0800\n"
+"POT-Creation-Date: 2026-12-19\n"
+"PO-Revision-Date: 2026-12-19 06:00+0800\n"
 "Last-Translator: Nanoka42\n"
 "Language-Team: Simplified Chinese\n"
 "Language: zh\n"
@@ -436,7 +436,7 @@ msgstr "集族的并集世界"
 
 #: Game/Levels/FamInter/L01intersub.lean:11
 msgid "Family intersection is subset"
-msgstr "集族的交集是每个成员的子集"
+msgstr "集族的交集是其每个元素的子集"
 
 #. §0: `have`
 #. §1: `«{x}» ∈ B`
@@ -492,17 +492,6 @@ msgstr "对任意集合 §0 和 §1，都有 §2。"
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `inter_assoc A B C`
-#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
-#. §5: `Set.inter_assoc`
-#: Game/Levels/Inter/L08inter_assoc.lean:24
-msgid "For any sets §0, §1, and §2, §3 is a proof of the\n"
-"statement §4.  Im Mathlib, the name of this theorem is §5."
-msgstr "对任意集合 §0、§1 和 §2，§3 都是命题 §4 的证明。在 Mathlib 中，这个定理的名字是 §5。"
-
-#. §0: `A`
-#. §1: `B`
-#. §2: `C`
 #. §3: `inter_distrib_left A B C`
 #. §4: `A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)`
 #. §5: `Set.inter_distrib_left`
@@ -516,9 +505,10 @@ msgstr "对任意集合 §0、§1 和 §2，§3 都是命题 §4 的证明。在
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `union_assoc A B C`
-#. §4: `(A ∪ B) ∪ C = A ∪ (B ∪ C)`
-#. §5: `Set.union_assoc`
+#. §3: `inter_assoc A B C`
+#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
+#. §5: `Set.inter_assoc`
+#: Game/Levels/Inter/L08inter_assoc.lean:24
 #: Game/Levels/Union/L06union_assoc.lean:27
 msgid "For any sets §0, §1, and §2, §3 is a proof of the\n"
 "statement §4.  In Mathlib, the name of this theorem is §5."
@@ -1273,7 +1263,7 @@ msgstr "如果 §0 表示某个对象，那么 §1 就表示仅以 §2 为元素
 msgid "If §0 is a family of sets from §1, then the *union* of §2 is the set of all objects from\n"
 "§3 that belong to at least one element of §4.  We'll investigate unions of families in this\n"
 "world."
-msgstr "设 §0 是全集 §1 上的一个集族。§2 的*并集*由这样的对象组成：它们来自 §3，并且各自至少属于 §4 中的一个集合。在这个世界里，我们将研究集族的并集。"
+msgstr "设 §0 是全集 §1 上的一个集族。§3 中的一个对象属于 §2 的*并集*，当且仅当它至少属于 §4 的一个元素。在这个世界里，我们将研究集族的并集。"
 
 #. §0: `A`
 #. §1: `U`
@@ -1724,7 +1714,7 @@ msgid "In this level we have two families of sets, §0 and §1, with §2.  That 
 "leads to a smaller result; more precisely, you're going to prove that §5.\n"
 "\n"
 "Of course, by now you know how to start a proof that one set is a subset of another."
-msgstr "本关有两个集族 §0 和 §1，且 §2。因此，求 §3 时，除了要把 §4 的所有成员取交集，还可能有更多集合参与。你将证明：参与求交的集合越多，得到的交集就越小（也可能相等）。准确地说，§5。\n"
+msgstr "本关有两个集族 §0 和 §1，且 §2。因此，求 §3 时，除了要对 §4 中的所有集合取交集，还可能有更多集合参与。你将证明：参与求交的集合越多，得到的交集就越小（也可能相等）。准确地说，§5。\n"
 "\n"
 "你已经知道，要证明一个集合是另一个集合的子集，该从哪里入手了。"
 
@@ -1851,7 +1841,7 @@ msgstr "本关要用到交集的定义。表达这一定义的定理叫作 §0�
 #: Game/Levels/FamUnion/L04unionpair.lean:13
 msgid "In this level, you'll show that, as with intersections, family unions generalize the\n"
 "unions we studied in Union World."
-msgstr "在这一关，你将看到，交集可以从两个集合推广到整个集族，并集也一样。你要证明，集族的并集推广了我们在并集世界里学过的两个集合的并集。"
+msgstr "在并集世界里，我们学过两个集合的并集。这一关，你将证明，这个概念也可以像交集一样推广到整个集族。"
 
 #. §0: `Aᶜᶜ = A`
 #. §1: `Aᶜ`
@@ -1892,7 +1882,7 @@ msgstr "在本关的定理中，假设 §0 是 §1 的简写，目标是 §2。�
 
 #: Game/Levels/FamCombo.lean:17
 msgid "In this world we combine family unions and intersections with each other, and with complements.\n"
-"This level contains some of the hardest proofs in the game, but you can solve them by applying\n"
+"This world contains some of the hardest proofs in the game, but you can solve them by applying\n"
 "what you've learned so far.  Good luck!"
 msgstr "在这个世界里，我们会把集族的并集、交集和补集结合起来使用。这里的几道证明题堪称全游戏最难的题目，不过运用前面学过的知识，你就能完成它们。祝你顺利！"
 
@@ -1911,7 +1901,7 @@ msgstr "交集对并集的分配律"
 
 #: Game/Levels/Inter/L03inter_sub_left.lean:11
 msgid "Intersection is a subset"
-msgstr "交集是左边集合的子集"
+msgstr "交集作为子集"
 
 #: Game/Levels/Inter/L08inter_assoc.lean:11
 msgid "Intersection is associative"
@@ -2624,11 +2614,11 @@ msgid "So far the elements of all of our sets have been objects in the universe 
 "that belong to every element of §20."
 msgstr "到目前为止，我们遇到的集合，其元素都是全集 §0 中的对象。不过，集合里的元素也可以是别的东西！在接下来的两个世界里，我们要研究一类特殊的集合：它们的每个元素本身都是*由 §1 中的对象组成的集合*。我们把这样的集合称为 §2 上的*集族*。要表示 §3 是 §4 上的集族，可以写 §5。\n"
 "\n"
-"例如，设 §6 由某个俱乐部的全体会员组成，现在要从中选出五人组成委员会。所有可能的委员会合在一起，就是 §7 上的一个集族。这个集族的每个成员都是一个由五名会员组成的集合。\n"
+"例如，设 §6 由某个俱乐部的全体会员组成，现在要从中选出五人组成委员会。所有可能的委员会合在一起，就是 §7 上的一个集族。这个集族的每个元素都是一个由五名会员组成的集合。\n"
 "\n"
 "集族本身也是集合，所以你学过的关于集合的知识同样适用于集族。例如，如果有 §8 和 §9，那么 §10 就是命题 §11 的证明。类似地，§12 是 §13 的证明，§14 是 §15 的证明。\n"
 "\n"
-"在这个世界里，我们把交集的概念推广到集族。如果 §16 是 §17 上的一个集族，那么集族 §18 的*交集*就是它的所有成员共有的元素组成的集合。也就是说，对 §19 中的一个对象来说，它属于这个交集，当且仅当它属于 §20 中的每一个集合。"
+"在这个世界里，我们把交集的概念推广到集族。如果 §16 是 §17 上的一个集族，那么集族 §18 的*交集*就是由这些集合共有的元素组成的集合。也就是说，§19 中的一个对象属于这个交集，当且仅当它属于 §20 的每个元素。"
 
 #. §0: `have h2 := h1 {s | ...}`
 #. §1: `...`
@@ -2660,7 +2650,7 @@ msgstr "交集的子集"
 
 #: Game/Levels/FamUnion/L02subunion.lean:11
 msgid "Subset of family union"
-msgstr "每个成员都包含于集族的并集"
+msgstr "集族的每个元素都是其并集的子集"
 
 #. §0: $s \\in F$
 #. §1: $u \\in G$
@@ -2790,7 +2780,7 @@ msgstr "设 §0 是一个集合，§1 是一个集族。这一关要找出 §2 �
 #: Game/Levels/FamUnion/L06unionsub.lean:19
 msgid "Suppose §0 is a set and §1 is a family of sets.  Then §2 is a subset of §3\n"
 "if and only if every element of §4 is a subset of §5."
-msgstr "设 §0 是集合，§1 是集族。§2 是 §3 的子集，当且仅当 §4 的每个成员都是 §5 的子集。"
+msgstr "设 §0 是集合，§1 是集族。§2 是 §3 的子集，当且仅当 §4 中的每个元素都是 §5 的子集。"
 
 #. §0: $A$
 #. §1: $F$
@@ -2801,7 +2791,7 @@ msgstr "设 §0 是集合，§1 是集族。§2 是 §3 的子集，当且仅当
 #: Game/Levels/FamInter/L05subinter.lean:19
 msgid "Suppose §0 is a set and §1 is a family of sets.  Then §2 is a subset of §3 if\n"
 "and only if §4 is a subset of every element of §5."
-msgstr "设 §0 是一个集合，§1 是一个集族。§2 是 §3 的子集，当且仅当 §4 是 §5 中每个集合的子集。"
+msgstr "设 §0 是一个集合，§1 是一个集族。§2 是 §3 的子集，当且仅当 §4 是 §5 中每个元素的子集。"
 
 #. §0: $A$
 #. §1: $F$
@@ -3039,7 +3029,7 @@ msgstr "定理 §0 可以证明一个接近目标的中间结论。你能看出�
 #. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push Not`
+#. §5: `push`
 #. §6: `apply`
 #. §7: `compl_compl`
 #: Game/Levels/Comp/L04compcomp.lean:101
@@ -3314,7 +3304,7 @@ msgstr "要研究补集，我们需要理解否定命题，也就是断言某件
 "\n"
 "如果 §0 是一个命题，那么 §1 表示「§2 不成立」。要输入符号 §3，请键入 §4。\n"
 "\n"
-"Lean 把 §5 理解为「如果 §6 成立，就会导出矛盾」。更形式化地说，Lean 将 §7 解释为 §8，其中 §9 表示一个不成立的命题。\n"
+"Lean 把 §5 理解为「如果 §6 成立，就会导出矛盾」。更形式化地说，Lean 将 §7 解释为 §8，其中 §9 表示一个假命题。\n"
 "\n"
 "证明否定命题的一个常用方法是*反证法*。要证明形如 §10 的命题，可以先假设 §11 成立，再由这个假设推出矛盾。在 Lean 中可以用 §12 来开始这样的证明。"
 
@@ -3377,7 +3367,7 @@ msgid "To work with unions of families, we'll need to know how to work with exis
 "the existential statement.)  In this level, you'll try out this theorem."
 msgstr "要处理集族的并集，我们需要先学会使用存在命题。假设 §0 是一个关于待定对象 §1 的命题，那么 §2 表示「至少有一个 §3 使 §4 成立」。符号 §5 称为*存在量词*，在 Lean 中输入 §6 就能打出这个符号。\n"
 "\n"
-"要证明 §7，最简单的方法是指定 §8 的一个值，并证明 §10 取这个值时 §9 成立。我们可以用定理 §11 来这样做。对某个对象 §13，如果你有 §12，那么 §14 就是命题 §15 的证明。（对象 §16 有时称为这个存在命题的*见证元*。）这一关就来试试这条定理。"
+"要证明 §7，最简单的方法是指定 §8 的一个值，并证明 §10 取这个值时 §9 成立。我们可以用定理 §11 来这样做。对某个对象 §13，如果你有 §12，那么 §14 就是命题 §15 的证明。对象 §16 有时称为这个存在命题的*见证元*（witness，也译「见证」）。这一关就来试试这条定理。"
 
 #. §0: `apply Exists.intro (A ∩ «{t}»)`
 #. §1: `use A ∩ «{t}»`
@@ -3388,7 +3378,7 @@ msgstr "试试 §0 或 §1。"
 
 #: Game/Levels/FamCombo/L03commonelt.lean:11
 msgid "Two families with an element in common"
-msgstr "两个集族有共同成员"
+msgstr "两个集族有共同元素"
 
 #: Game/Levels/Union.lean:14
 msgid "Union World"
@@ -3424,7 +3414,7 @@ msgstr "扩大集族时，并集不会变小"
 
 #: Game/Levels/FamUnion/L06unionsub.lean:11
 msgid "Union subset of a set"
-msgstr "证明并集是某个集合的子集"
+msgstr "并集是一个集合的子集"
 
 #: Game/Levels/Union/L04union_sub_swap.lean:11
 msgid "Union subset of swap"
@@ -3594,7 +3584,7 @@ msgstr "欢迎来到子集世界！在这里，你将认识集合和子集，并
 "\n"
 "这个世界里的集合，其元素都来自同一个全集 §0。要说明对象 §1 属于全集 §2，我们写作 §3。要说明 §4 是由 §5 中的对象组成的集合，我们写作 §6。（用 Lean 的术语来说，§7 的*类型*是 §8，§9 的*类型*是 §10。）要表示 §11 是 §12 的一个元素，我们写作 §13。（要输入符号 §14，可以键入 §15 或 §16，再按一下空格键。）\n"
 "\n"
-"在这个游戏里，你将使用称为*策略*的工具来证明定理。你要做的是按恰当的顺序运用策略，完成证明。\n"
+"在这个游戏里，你将使用称为*策略*的工具来证明定理。你要做的是按正确的顺序运用策略，完成证明。\n"
 "\n"
 "先来学几个基本策略吧。点击下方的「开始」进入第一关。"
 

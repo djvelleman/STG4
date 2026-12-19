@@ -51,10 +51,9 @@ TheoremTab "{ }"
 /-- Suppose $A$ and $B$ are sets.  Then $A \cap B = \bigcap \{A, B\}$. -/
 Statement (A B : Set U) : A ∩ B = ⋂₀ {A, B} := by
   ext x
+  rewrite [mem_inter_iff, mem_sInter]
   apply Iff.intro
   intro h1
-  rewrite [mem_inter_iff] at h1
-  rewrite [mem_sInter]
   intro t h2
   rewrite [mem_pair] at h2
   rcases h2 with hA | hB
@@ -65,8 +64,6 @@ Statement (A B : Set U) : A ∩ B = ⋂₀ {A, B} := by
   rewrite [hB]
   exact h1.right
   intro h1
-  rewrite [mem_inter_iff]
-  rewrite [mem_sInter] at h1
   apply And.intro
   Hint (strict := true) (hidden := true) "It would be helpful if you knew that `A ∈ \{A, B}`.
   You can use `have` to assert it.  If you don't see right

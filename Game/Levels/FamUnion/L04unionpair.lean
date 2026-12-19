@@ -19,10 +19,9 @@ unions we studied in Union World.
 /-- Suppose $A$ and $B$ are sets.  Then $A \cup B = \bigcup \{A, B\}$. -/
 Statement (A B : Set U) : A ∪ B = ⋃₀ {A, B}:= by
   ext x
+  rewrite [mem_union, mem_sUnion]
   apply Iff.intro
   intro h1
-  rewrite [mem_sUnion]
-  rewrite [mem_union] at h1
   rcases h1 with hA | hB
   use A
   apply And.intro
@@ -37,8 +36,6 @@ Statement (A B : Set U) : A ∪ B = ⋃₀ {A, B}:= by
   rfl
   exact hB
   intro h1
-  rewrite [mem_union]
-  rewrite [mem_sUnion] at h1
   Hint "Remember, you can use `obtain` to introduce a name for the set that is asserted to
   exist in `{h1}`."
   obtain ⟨t, ht⟩ := h1

@@ -1816,7 +1816,7 @@ msgstr ""
 #. §3: `A ∈ {A, B}`
 #. §4: `hAinAB : A ∈ {A, B}`
 #. §5: `have`
-#: Game/Levels/FamInter/L03interpair.lean:71
+#: Game/Levels/FamInter/L03interpair.lean:68
 msgid "It would be helpful if you knew that §0.\n"
 "You can use §1 to assert it.  If you don't see right\n"
 "away how to justify this assertion, you can just write §2 and Lean will\n"
@@ -2026,7 +2026,7 @@ msgstr ""
 #. §1: `rewrite [«{hA}»]`
 #. §2: `«{t}»`
 #. §3: `A`
-#: Game/Levels/FamInter/L03interpair.lean:61
+#: Game/Levels/FamInter/L03interpair.lean:60
 msgid "Now that you have §0, you can use §1 to replace §2 with\n"
 "§3 in the goal."
 msgstr ""
@@ -2340,7 +2340,7 @@ msgstr ""
 
 #. §0: `obtain`
 #. §1: `«{h1}»`
-#: Game/Levels/FamUnion/L04unionpair.lean:42
+#: Game/Levels/FamUnion/L04unionpair.lean:39
 msgid "Remember, you can use §0 to introduce a name for the set that is asserted to\n"
 "exist in §1."
 msgstr ""
@@ -2394,7 +2394,7 @@ msgstr ""
 #. §3: `«{x}» ∈ ⋃₀ F`
 #. §4: `apply «{h1}»`
 #. §5: `«{x}» ∈ ⋃₀ F`
-#: Game/Levels/FamCombo/L01compunion.lean:36
+#: Game/Levels/FamCombo/L01compunion.lean:35
 msgid "Since §0 is a negative statement, a good way to reach a contradiction\n"
 "would be to contradict it.  In other words, §1 would prove the goal §2 if you can\n"
 "fill in the blank with a proof of §3.  That means the tactic §4 will\n"
@@ -3051,8 +3051,8 @@ msgstr ""
 #. §3: `«{t}»ᶜ ∈ {s | sᶜ ∈ F}`
 #. §4: `«{h2}»a : «{t}»ᶜ ∈ {s | sᶜ ∈ F}`
 #. §5: `have`
-#: Game/Levels/FamCombo/L01compunion.lean:55
-#: Game/Levels/FamCombo/L01compunion.lean:66
+#: Game/Levels/FamCombo/L01compunion.lean:52
+#: Game/Levels/FamCombo/L01compunion.lean:63
 msgid "To make use of §0, you'll need to assert §1.  If you don't see\n"
 "right away how to justify this assertion, you can just write §2\n"
 "and Lean will set §3 as your immediate goal.  Once you achieve that goal,\n"
@@ -3379,8 +3379,8 @@ msgid "What happens if you intersect §0 with §1, for two families §2 and §3?
 msgstr ""
 
 #. §0: `«{h1}»`
-#: Game/Levels/FamCombo/L01compunion.lean:53
-#: Game/Levels/FamCombo/L01compunion.lean:64
+#: Game/Levels/FamCombo/L01compunion.lean:50
+#: Game/Levels/FamCombo/L01compunion.lean:61
 msgid "What set can you apply §0 to?"
 msgstr ""
 

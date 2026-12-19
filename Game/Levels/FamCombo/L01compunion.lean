@@ -25,12 +25,11 @@ reexpress negative statements, or you can use proof by contradiction.
 /-- For any family of sets $F$, $(\bigcup F)^c = \bigcap \{s \mid s^c \in F\}$. -/
 Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
   ext x
+  rewrite [mem_compl_iff, mem_sInter]
   apply Iff.intro
   intro h1
-  rewrite [mem_sInter]
   intro t h2
   rewrite [mem_setOf] at h2
-  rewrite [mem_compl_iff] at h1
   Branch
     by_contra h3
     Hint "Since `{h1}` is a negative statement, a good way to reach a contradiction
@@ -44,8 +43,6 @@ Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
   push Not at h3
   exact h3
   intro h1
-  rewrite [mem_sInter] at h1
-  rewrite [mem_compl_iff]
   Branch
     by_contra h2
     rewrite [mem_sUnion] at h2

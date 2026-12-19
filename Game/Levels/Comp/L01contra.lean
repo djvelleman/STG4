@@ -59,9 +59,9 @@ positive statement.  Lean treats `¬P` as meaning `P → False`, so if you also 
 then `h hP` will be a proof of `False`.  That means that if you are doing a proof by
 contradiction, so your goal is `False`, then `exact h hP` will close the goal.
 -/
-DefinitionDoc not as "¬"
+DefinitionDoc Not as "¬"
 
-NewDefinition not
+NewDefinition Not
 
 /-- Suppose $x \in A$ and $x \notin B$.  Then $\neg A \subseteq B$. -/
 Statement {A B : Set U} {x : U} (h1 : x ∈ A) (h2 : x ∉ B) : ¬A ⊆ B := by

@@ -1157,7 +1157,7 @@ msgstr ""
 #. §3: `compl_inter B C`
 #. §4: `(B ∩ C)ᶜ = Bᶜ ∪ Cᶜ`
 #. §5: `compl_inter Aᶜ (B ∩ C)ᶜ`
-#. §6: `(Aᶜ ∩ (B ∩ C)ᶜ)ᶜ = Aᶝᶜ ∪ (B ∩ C)ᶜᶜ`
+#. §6: `(Aᶜ ∩ (B ∩ C)ᶜ)ᶜ = Aᶜᶜ ∪ (B ∩ C)ᶜᶜ`
 #. §7: `rewrite [compl_inter]`
 #. §8: `compl_inter`
 #: Game.Levels.Combo.L04union_distrib_inter
@@ -1808,20 +1808,6 @@ msgid ""
 msgstr ""
 "Доказательство теоремы на этом уровне совсем простое.\n"
 "Поскольку §0 и §1 эквивалентны по определению, тактика §2 сразу закроет цель."
-
-#. §0: `A`
-#. §1: `B`
-#. §2: `C`
-#. §3: `inter_assoc A B C`
-#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
-#. §5: `Set.inter_assoc`
-#: Game.Levels.Inter.L08inter_assoc
-msgid ""
-"For any sets §0, §1, and §2, §3 is a proof of the\n"
-"statement §4.  Im Mathlib, the name of this theorem is §5."
-msgstr ""
-"Для любых множеств §0, §1 и §2 выражение §3 является доказательством\n"
-"утверждения §4. В библиотеке Mathlib эта теорема называется §5."
 
 #. §0: `«{h2}»`
 #: Game.Levels.FamInter.L06eltwiseunion
@@ -2806,7 +2792,7 @@ msgstr ""
 #. §2: `push Not at h`
 #. §3: `h`
 #. §4: `apply`
-#. §5: `push Not`
+#. §5: `push`
 #. §6: `apply`
 #. §7: `compl_compl`
 #: Game.Levels.Comp.L04compcomp
@@ -3462,9 +3448,10 @@ msgstr "Попробуйте §0 или §1."
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
-#. §3: `union_assoc A B C`
-#. §4: `(A ∪ B) ∪ C = A ∪ (B ∪ C)`
-#. §5: `Set.union_assoc`
+#. §3: `inter_assoc A B C`
+#. §4: `(A ∩ B) ∩ C = A ∩ (B ∩ C)`
+#. §5: `Set.inter_assoc`
+#: Game.Levels.Inter.L08inter_assoc
 #: Game.Levels.Union.L06union_assoc
 msgid ""
 "For any sets §0, §1, and §2, §3 is a proof of the\n"
@@ -4965,11 +4952,13 @@ msgstr ""
 msgid ""
 "In this world we combine family unions and intersections with each other, "
 "and with complements.\n"
-"This level contains some of the hardest proofs in the game!"
+"This world contains some of the hardest proofs in the game, but you can solve them by applying\n"
+"what you've learned so far.  Good luck!"
 msgstr ""
 "В этом мире мы будем комбинировать объединения и пересечения семейств друг с "
 "другом, а также с дополнениями.\n"
-"Здесь собраны одни из самых сложных доказательств в игре!"
+"Здесь вас ждут одни из самых сложных доказательств в игре, но вы справитесь "
+"с ними, если примените то, чему уже научились. Удачи!"
 
 #: Game.Levels.FamCombo
 msgid "Family Combination World"

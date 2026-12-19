@@ -400,8 +400,8 @@
  "Intersection World": "Мир пересечений",
  "In this world you'll prove theorems combining complements, intersections, and unions.  For\nthe most part, we'll leave you on your own to figure out these proofs.":
  "В этом мире вы будете доказывать теоремы, в которых сочетаются дополнения, пересечения и объединения. По\nбольшей части мы предоставим вам возможность найти эти доказательства самостоятельно.",
- "In this world we combine family unions and intersections with each other, and with complements.\nThis level contains some of the hardest proofs in the game!":
- "В этом мире мы будем комбинировать объединения и пересечения семейств друг с другом, а также с дополнениями.\nЗдесь собраны одни из самых сложных доказательств в игре!",
+ "In this world we combine family unions and intersections with each other, and with complements.\nThis world contains some of the hardest proofs in the game, but you can solve them by applying\nwhat you've learned so far.  Good luck!":
+ "В этом мире мы будем комбинировать объединения и пересечения семейств друг с другом, а также с дополнениями.\nЗдесь вас ждут одни из самых сложных доказательств в игре, но вы справитесь с ними, если примените то, чему уже научились. Удачи!",
  "In this proof, we'll need a new proof technique: proof by cases.  And we'll need a new\ntactic to implement that technique in Lean: §0.":
  "В этом доказательстве нам понадобится новый приём — разбор случаев. А чтобы применить\nэтот приём в Lean, нам потребуется новая тактика: §0.",
  "In this level, §0 and §1 are families of sets, and you'll work out how §2 is related\nto §3 and §4.":
@@ -553,8 +553,6 @@
  "Для любых множеств §0, §1 и §2 выражение §3 является доказательством\nутверждения §4. В библиотеке Mathlib эта теорема называется §5.",
  "For any sets §0, §1, and §2, §3 is a proof of the\nstatement §4.  In Mathlib, the name of this theorem\nis §5.":
  "Для любых множеств §0, §1 и §2 выражение §3 является доказательством\nутверждения §4. В библиотеке Mathlib эта теорема\nназывается §5.",
- "For any sets §0, §1, and §2, §3 is a proof of the\nstatement §4.  Im Mathlib, the name of this theorem is §5.":
- "Для любых множеств §0, §1 и §2 выражение §3 является доказательством\nутверждения §4. В библиотеке Mathlib эта теорема называется §5.",
  "For any sets §0 and §1, §2.": "Для любых множеств §0 и §1 выполняется §2.",
  "For any sets §0 and §1, §2 is a proof of the\nstatement §3.  In Mathlib, the name of this theorem is §4.":
  "Для любых множеств §0 и §1 выражение §2 является доказательством\nутверждения §3. В библиотеке Mathlib эта теорема называется §4.",

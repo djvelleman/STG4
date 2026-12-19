@@ -22,7 +22,7 @@ two sets have exactly the same elements, then they are equal.
 TheoremTab "∩∪"
 
 /-- For any sets `A`, `B`, and `C`, `inter_assoc A B C` is a proof of the
-statement `(A ∩ B) ∩ C = A ∩ (B ∩ C)`.  Im Mathlib, the name of this theorem is `Set.inter_assoc`. -/
+statement `(A ∩ B) ∩ C = A ∩ (B ∩ C)`.  In Mathlib, the name of this theorem is `Set.inter_assoc`. -/
 TheoremDoc STG4.inter_assoc as "inter_assoc" in "∩∪"
 
 /-- If your goal is `A = B`, where `A` and `B` are sets, then the tactic `ext x` will introduce

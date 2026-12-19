@@ -404,8 +404,8 @@
  "Intersection World": "Mundo de las intersecciones",
  "In this world you'll prove theorems combining complements, intersections, and unions.  For\nthe most part, we'll leave you on your own to figure out these proofs.":
  "En este mundo tendrás que demostrar teoremas combinando complementarios, intersecciones y uniones. Por lo general, te dejaremos solo para que descubras estas pruebas por ti mismo.",
- "In this world we combine family unions and intersections with each other, and with complements.\nThis level contains some of the hardest proofs in the game!":
- " En este mundo combinamos uniones e intersecciones de familias entre sí y con complementos.\nEste nivel contiene algunas de las pruebas más difíciles del juego!",
+ "In this world we combine family unions and intersections with each other, and with complements.\nThis world contains some of the hardest proofs in the game, but you can solve them by applying\nwhat you've learned so far.  Good luck!":
+ "En este mundo combinamos uniones e intersecciones de familias entre sí y con complementos.\nAquí encontrarás algunas de las demostraciones más difíciles del juego, pero podrás completarlas aplicando lo que has aprendido hasta ahora. ¡Buena suerte!",
  "In this proof, we'll need a new proof technique: proof by cases.  And we'll need a new\ntactic to implement that technique in Lean: §0.":
  " En esta prueba, necesitaremos una nueva técnica de demostración: demostración por casos. Y necesitaremos una nueva táctica para implementar esa técnica en Lean: §0.",
  "In this level, §0 and §1 are families of sets, and you'll work out how §2 is related\nto §3 and §4.":
@@ -554,11 +554,9 @@
  "For any sets §0, §1, and §2, §3.":
  "Para cualesquiera conjuntos §0, §1, §2 y  §3.",
  "For any sets §0, §1, and §2, §3 is a proof of the\nstatement §4.  In Mathlib, the name of this theorem is §5.":
- " Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba del enunciado §4. En Mathlib, el nombre de este teorema es §5.",
+ "Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba del enunciado §4. En Mathlib, el nombre de este teorema es §5.",
  "For any sets §0, §1, and §2, §3 is a proof of the\nstatement §4.  In Mathlib, the name of this theorem\nis §5.":
  "Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba del enunciado §4. En Mathlib, el nombre de este teorema es §5.",
- "For any sets §0, §1, and §2, §3 is a proof of the\nstatement §4.  Im Mathlib, the name of this theorem is §5.":
- "Para cualesquiera conjuntos §0, §1 y §2, §3 es una prueba de §4. En Mathlib, el nombre de este teorema es §5.",
  "For any sets §0 and §1, §2.": "Para cualesquiera conjuntos §0, §1y §2.",
  "For any sets §0 and §1, §2 is a proof of the\nstatement §3.  In Mathlib, the name of this theorem is §4.":
  "Para cualesquiera conjuntos §0 y §1, §2 es una prueba del enunciado §3.  En Mathlib, el nombre de este teorema es §4.",

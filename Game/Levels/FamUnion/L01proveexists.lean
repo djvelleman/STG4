@@ -41,9 +41,9 @@ The tactic `obtain ⟨w, hw⟩ := h` will
 introduce a new object `w` and a new assumption `hw : P w` into the proof.  To enter the
 angle brackets `⟨ ⟩`, type either `\<` and `\>` or `\langle` and `\rangle`.
 -/
-DefinitionDoc ex as "∃"
+DefinitionDoc Exists as "∃"
 
-NewDefinition ex
+NewDefinition Exists
 
 /-- If `P x` represents a statement about `x` and you have `h : P a`, for some object `a`, then
 `Exists.intro a h` is a proof of `∃ x, P x`. -/

@@ -23,9 +23,9 @@ naming of theorems in Lean is systematic, but there are occasional surprises.)
 
 /-- If `A` and `B` are sets, then `A ∪ B` is the union of `A` and `B`.
 To enter the symbol `∪`, type `\union`. -/
-DefinitionDoc union as "∪"
+DefinitionDoc Set.union as "∪"
 
-NewDefinition union
+NewDefinition Set.union
 
 TheoremTab "∩∪"
 

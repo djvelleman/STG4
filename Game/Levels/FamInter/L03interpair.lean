@@ -34,9 +34,9 @@ There is another way to define sets.  If `P x` is a statement about an
 unspecified object `x`, then `{x | P x}` denotes the set of all values of `x` that make `P x`
 come out true.  This is often called *set-builder notation*.
 -/
-DefinitionDoc SetDef as "{ }"
+DefinitionDoc Set as "{ }"
 
-NewDefinition SetDef
+NewDefinition Set
 
 lemma mem_pair (t A B : U) : t ∈ {A, B} ↔ t = A ∨ t = B := by rfl
 

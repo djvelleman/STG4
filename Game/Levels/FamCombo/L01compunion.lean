@@ -29,7 +29,7 @@ Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
   apply Iff.intro
   intro h1
   intro t h2
-  rewrite [mem_setOf] at h2
+  rewrite [mem_ofPred] at h2
   Branch
     by_contra h3
     Hint "Since `{h1}` is a negative statement, a good way to reach a contradiction
@@ -67,7 +67,7 @@ Statement (F : Set (Set U)) : (⋃₀ F)ᶜ = ⋂₀ {s | sᶜ ∈ F} := by
   with the proof of your original goal.  For further details, click on `have` in the list of tactics
   on the right."
   have h3a : tᶜ ∈ {A | Aᶜ ∈ F}
-  rewrite [mem_setOf]
+  rewrite [mem_ofPred]
   rewrite [compl_compl]
   exact h2
   have h4 := h3 h3a

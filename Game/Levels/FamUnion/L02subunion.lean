@@ -27,9 +27,9 @@ In this level, you'll try out these ideas.
 "
 
 /-- `⋃₀ F` is the union of the family of sets `F`.  To enter the symbol `⋃₀`, type `\U0`. -/
-DefinitionDoc famunion as "⋃₀"
+DefinitionDoc Set.sUnion as "⋃₀"
 
-NewDefinition famunion
+NewDefinition Set.sUnion
 
 /-- Lean will recognize `mem_sUnion` as a proof of any statement of the form
 `x ∈ ⋃₀ F ↔ ∃ t ∈ F, x ∈ t`.  In Mathlib, the name of this theorem is `Set.mem_sUnion`. -/

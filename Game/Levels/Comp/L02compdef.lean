@@ -38,7 +38,7 @@ NewTactic rfl
 /-- If `A` is a of objects from the universe `U`, then `Aᶜ` is the complement of `A`; that is,
 `Aᶜ` is the set of objects from `U` that are not elements of `A`.  You can enter the symbol `ᶜ`
 by typing `\compl` or `\^c`. -/
-DefinitionDoc comp as "ᶜ"
+DefinitionDoc Set.compl as "ᶜ"
 
 /-- `P ↔ Q` means "`P` if and only if `Q`".  You can enter the symbol `↔` by typing `\iff`.
 
@@ -56,9 +56,9 @@ and `Q → P` as your goals.  In this situation, the tactic `constructor` has th
 Lean will recognize `h.mp` as a proof of `P → Q` and `h.mpr` as a proof of `Q → P`.  You may
 also find it helpful to use `h` in the `rewrite` tactic.
 -/
-DefinitionDoc iff as "↔"
+DefinitionDoc Iff as "↔"
 
-NewDefinition comp iff
+NewDefinition Set.compl Iff
 
 TheoremTab "ᶜ"
 

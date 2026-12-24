@@ -1782,9 +1782,9 @@ msgstr "这一关里，我们有假设 §0、§1 和 §2。上一关已经看到
 #. §4: `P x`
 #. §5: `{x | x ∈ A ∧ x ∈ B}`
 #. §6: `A ∩ B`
-#. §7: `mem_setOf`
+#. §7: `mem_ofPred`
 #. §8: `a ∈ {x | P x} ↔ P a`
-#. §9: `rewrite [mem_setOf]`
+#. §9: `rewrite [mem_ofPred]`
 #. §10: `a ∈ {x | P x}`
 #. §11: `P a`
 #: Game/Levels/FamUnion/L07eltwiseinter.lean:13
@@ -3712,7 +3712,7 @@ msgid "You can use §0 to\n"
 "justify the assertion §1."
 msgstr "你可以用 §0 证明 §1。"
 
-#. §0: `rewrite [mem_setOf]`
+#. §0: `rewrite [mem_ofPred]`
 #: Game/Levels/FamUnion/L07eltwiseinter.lean:58
 msgid "You can use §0 to write out the meaning of the goal."
 msgstr "可以用 §0 按定义展开目标。"

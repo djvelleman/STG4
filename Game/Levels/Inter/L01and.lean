@@ -35,9 +35,9 @@ as separate goals.  In this situation, the tactic `constructor` has the same eff
 
 Lean will recognize `h.left` as a proof of `P` and `h.right` as a proof of `Q`.
 -/
-DefinitionDoc and as "∧"
+DefinitionDoc And as "∧"
 
-NewDefinition and
+NewDefinition And
 
 /-- Suppose $x \in A$ and $x \in B$.  Then $x \in A$. -/
 Statement (x : U) (A B : Set U) (h : x ∈ A ∧ x ∈ B) : x ∈ A := by

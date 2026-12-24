@@ -40,9 +40,9 @@ NewTactic exact
 /-- `x ∈ A` means that `x` is an element of `A`.  To enter the symbol `∈`, type
 `\mem` or `\in`.  `x ∉ A` means that `x` is not an element of `A`.  To enter the
 symbol `∉`, type `\notin` or `\inn`. -/
-DefinitionDoc elt as "∈"
+DefinitionDoc Set.Mem as "∈"
 
-NewDefinition elt
+NewDefinition Set.Mem
 
 /-- Let $x$ be an object in the universe $U$, and let $A$ be a set whose elements
 come from $U$.  Suppose that $x \in A$.  Then $x \in A$. -/

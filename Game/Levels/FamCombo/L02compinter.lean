@@ -43,7 +43,7 @@ Statement (F : Set (Set U)) : (⋂₀ F)ᶜ = ⋃₀ {s | sᶜ ∈ F} := by
   push Not at h1
   obtain ⟨t, ht⟩ := h1
   use tᶜ
-  rewrite [mem_setOf, compl_compl, mem_compl_iff]
+  rewrite [mem_ofPred, compl_compl, mem_compl_iff]
   exact ht
   intro h1
   rewrite [mem_compl_iff, mem_sInter]
@@ -52,7 +52,7 @@ Statement (F : Set (Set U)) : (⋂₀ F)ᶜ = ⋃₀ {s | sᶜ ∈ F} := by
   obtain ⟨u, hu⟩ := h1
   use uᶜ
   apply And.intro
-  rewrite [mem_setOf] at hu
+  rewrite [mem_ofPred] at hu
   exact hu.left
   rewrite [mem_compl_iff]
   push Not

@@ -40,9 +40,9 @@ will break the proof into two cases.  In case 1, the assumption `h` is replaced 
 `hP : P `, and in case 2 it is replaced by `hQ : Q`.  In both cases, you must prove
 the goal.
 -/
-DefinitionDoc or as "∨"
+DefinitionDoc Or as "∨"
 
-NewDefinition or
+NewDefinition Or
 
 TheoremTab "Logic"
 

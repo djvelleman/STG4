@@ -475,7 +475,7 @@ msgstr ""
 "Обратите внимание, что §0 добавилось в список предположений.\n"
 "Сможете теперь завершить доказательство?"
 
-#. §0: `rewrite [mem_setOf]`
+#. §0: `rewrite [mem_ofPred]`
 #: Game.Levels.FamUnion.L07eltwiseinter
 msgid "You can use §0 to write out the meaning of the goal."
 msgstr "Вы можете использовать §0, чтобы расписать смысл цели."
@@ -5211,9 +5211,9 @@ msgstr "Пусть §0, §1 и §2. Тогда §3."
 #. §4: `P x`
 #. §5: `{x | x ∈ A ∧ x ∈ B}`
 #. §6: `A ∩ B`
-#. §7: `mem_setOf`
+#. §7: `mem_ofPred`
 #. §8: `a ∈ {x | P x} ↔ P a`
-#. §9: `rewrite [mem_setOf]`
+#. §9: `rewrite [mem_ofPred]`
 #. §10: `a ∈ {x | P x}`
 #. §11: `P a`
 #: Game.Levels.FamUnion.L07eltwiseinter

@@ -28,9 +28,9 @@ can type `\\inter` or `\\cap`.
 
 /-- If `A` and `B` are sets, then `A ∩ B` is the intersection of `A` and `B`.
 To enter the symbol `∩`, type `\inter` or `\cap`. -/
-DefinitionDoc inter as "∩"
+DefinitionDoc Set.inter as "∩"
 
-NewDefinition inter
+NewDefinition Set.inter
 
 TheoremTab "∩∪"
 

@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19\n"
+"POT-Creation-Date: 2026-12-23\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -1628,9 +1628,9 @@ msgstr ""
 #. §4: `P x`
 #. §5: `{x | x ∈ A ∧ x ∈ B}`
 #. §6: `A ∩ B`
-#. §7: `mem_setOf`
+#. §7: `mem_ofPred`
 #. §8: `a ∈ {x | P x} ↔ P a`
-#. §9: `rewrite [mem_setOf]`
+#. §9: `rewrite [mem_ofPred]`
 #. §10: `a ∈ {x | P x}`
 #. §11: `P a`
 #: Game/Levels/FamUnion/L07eltwiseinter.lean:13
@@ -3484,7 +3484,7 @@ msgid "You can use §0 to\n"
 "justify the assertion §1."
 msgstr ""
 
-#. §0: `rewrite [mem_setOf]`
+#. §0: `rewrite [mem_ofPred]`
 #: Game/Levels/FamUnion/L07eltwiseinter.lean:58
 msgid "You can use §0 to write out the meaning of the goal."
 msgstr ""

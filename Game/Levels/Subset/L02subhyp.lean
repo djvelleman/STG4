@@ -29,9 +29,9 @@ See if you can use this to complete this level.  If you need a hint, click on
 
 /-- `A ⊆ B` means that `A` is a subset of `B`.  To enter the symbol `⊆`,
 type `\sub`. -/
-DefinitionDoc sub as "⊆"
+DefinitionDoc Set.Subset as "⊆"
 
-NewDefinition sub
+NewDefinition Set.Subset
 
 /-- Suppose $A$ and $B$ are sets, $A \subseteq B$, and $x \in A$.
 Then $x \in B$. -/

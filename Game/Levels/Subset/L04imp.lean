@@ -31,9 +31,9 @@ some assumption.
 
 If you also have `hP : P`, then `h hP` is a proof of `Q`.
 -/
-DefinitionDoc imp as "→"
+DefinitionDoc Implies as "→"
 
-NewDefinition imp
+NewDefinition Implies
 
 /-- Use `intro` to introduce either a new assumption or a new object into your proof.
 

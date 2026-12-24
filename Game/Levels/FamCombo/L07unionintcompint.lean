@@ -29,7 +29,7 @@ Statement (F G : Set (Set U)) : (⋃₀ F) ∩ (⋂₀ G)ᶜ ⊆ ⋃₀ {s | ∃
   rewrite [mem_sUnion]
   use u ∩ vᶜ
   apply And.intro
-  rewrite [mem_setOf]
+  rewrite [mem_ofPred]
   use u
   apply And.intro
   exact hu.left

@@ -18,15 +18,15 @@ come out true.  This is often called *set-builder notation*.  For example,
 `{x | x ∈ A ∧ x ∈ B}` is another way to write `A ∩ B`.
 
 As usual, we have a theorem that states the meaning of set-builder notation.  Lean will
-recognize `mem_setOf` as a proof of any statement of the form `a ∈ {x | P x} ↔ P a`.
-And that means that `rewrite [mem_setOf]` will rewrite `a ∈ {x | P x}` as `P a`.
+recognize `mem_ofPred` as a proof of any statement of the form `a ∈ {x | P x} ↔ P a`.
+And that means that `rewrite [mem_ofPred]` will rewrite `a ∈ {x | P x}` as `P a`.
 "
 
-/-- Lean will recognize `mem_setOf` as a proof of any statement of the form
-`a ∈ {x | P x} ↔ P a`.  In Mathlib, the name of this theorem is `Set.mem_setOf`. -/
-TheoremDoc Set.mem_setOf as "mem_setOf" in "{ }"
+/-- Lean will recognize `mem_ofPred` as a proof of any statement of the form
+`a ∈ {x | P x} ↔ P a`.  In Mathlib, the name of this theorem is `Set.mem_ofPred`. -/
+TheoremDoc Set.mem_ofPred as "mem_ofPred" in "{ }"
 
-NewTheorem Set.mem_setOf
+NewTheorem Set.mem_ofPred
 
 TheoremTab "{ }"
 
@@ -55,8 +55,8 @@ Statement (A : Set U) (F : Set (Set U)) : A ∩ (⋃₀ F) = ⋃₀ {s | ∃ u �
   Hint (hidden := true) "Try `apply Exists.intro (A ∩ {t})` or `use A ∩ {t}`."
   use A ∩ t
   apply And.intro
-  Hint "You can use `rewrite [mem_setOf]` to write out the meaning of the goal."
-  rewrite [mem_setOf]
+  Hint "You can use `rewrite [mem_ofPred]` to write out the meaning of the goal."
+  rewrite [mem_ofPred]
   use t
   apply And.intro
   exact ht.left
@@ -67,7 +67,7 @@ Statement (A : Set U) (F : Set (Set U)) : A ∩ (⋃₀ F) = ⋃₀ {s | ∃ u �
   obtain ⟨t, ht⟩ := h1
   Hint (strict := true) "You can separate out the first half of `{ht}` with `have {ht}l := {ht}.left`."
   have htl := ht.left
-  rewrite [mem_setOf] at htl
+  rewrite [mem_ofPred] at htl
   obtain ⟨u, hu⟩ := htl
   Hint (hidden := true) "You know `{x} ∈ {t}` and `{t} = A ∩ {u}`.  So you can use `rewrite`
   to get `{x} ∈ A ∩ {u}`."

@@ -39,7 +39,7 @@ Statement (A : Set U) (h1 : ∀ F, (⋃₀ F = A → A ∈ F)) : ∃ x, A = {x} 
   apply Iff.intro
   intro h3
   obtain ⟨t, ht⟩ := h3
-  rewrite [mem_setOf] at ht
+  rewrite [mem_ofPred] at ht
   obtain ⟨y, hy⟩ := ht.left
   rewrite [hy.right] at ht
   rewrite [mem_singleton_iff] at ht
@@ -48,12 +48,12 @@ Statement (A : Set U) (h1 : ∀ F, (⋃₀ F = A → A ∈ F)) : ∃ x, A = {x} 
   intro h3
   use {x}
   apply And.intro
-  rewrite [mem_setOf]
+  rewrite [mem_ofPred]
   use x
   rewrite [mem_singleton_iff]
   rfl
   have h4 := h2 h3
-  rewrite [mem_setOf] at h4
+  rewrite [mem_ofPred] at h4
   obtain ⟨y, hy⟩ := h4
   use y
   exact hy.right

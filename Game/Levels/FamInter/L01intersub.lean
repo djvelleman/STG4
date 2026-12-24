@@ -32,7 +32,7 @@ In this level, you'll try out these ideas.
 "
 
 /-- `⋂₀ F` is the intersection of the family of sets `F`.  To enter the symbol `⋂₀`, type `\I0`. -/
-DefinitionDoc famint as "⋂₀"
+DefinitionDoc Set.sInter as "⋂₀"
 
 /-- If `P x` represents a statement about an unspecified object `x`, then `∀ x, P x` means
 "for all `x`, `P x` is true".  To enter the symbol `∀`, type `\forall`.
@@ -49,9 +49,9 @@ right *type* of object.  For example, if `x` stands for an object in the univers
 `a` must have type `U`; if `x` stands for a set of objects from the universe `U`, then `a` must
 have type `Set U`.
 -/
-DefinitionDoc all as "∀"
+DefinitionDoc Forall as "∀"
 
-NewDefinition famint all
+NewDefinition Set.sInter Forall
 
 /-- Lean will recognize `mem_sInter` as a proof of any statement of the form
 `x ∈ ⋂₀ F ↔ ∀ t ∈ F, x ∈ t`.  In Mathlib, the name of this theorem is `Set.mem_sInter`. -/

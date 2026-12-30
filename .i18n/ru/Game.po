@@ -1,3 +1,6 @@
+# Translator:
+# Konstantin Belyanin <https://github.com/k88-b>
+# Pre-translation: Gemini Argon
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"

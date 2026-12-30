@@ -52,8 +52,8 @@ Warning: In most browsers, deleting cookies will also clear the local storage
 
 * **Creator:** Daniel J. Velleman; based on the Natural Numbers Game, by Kevin Buzzard
 * **Game Engine:** Alexander Bentkamp, Jon Eugster, Patrick Massot
-* **Spanish Translation:** Miguel Marco
-* **Russian Translation:** Konstantin Belyanin
+* **Spanish Translation:** [Miguel Marco](https://github.com/miguelmarco)
+* **Russian Translation:** [Konstantin Belyanin](https://github.com/k88-b)
 
 ## Resources
 

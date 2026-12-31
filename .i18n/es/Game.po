@@ -1,4 +1,6 @@
 # SPDX-FileCopyrightText: 2025 Miguel Angel Marco Buzunariz <mmarco@unizar.es>
+# Translator:
+# Miguel Angel Marco Buzunariz <https://github.com/miguelmarco>
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"

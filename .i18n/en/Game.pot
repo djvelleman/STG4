@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.37.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26\n"
+"POT-Creation-Date: 2026-12-31\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -84,8 +84,9 @@ msgid "*Game version: 4.4*\n"
 "\n"
 "* **Creator:** Daniel J. Velleman; based on the Natural Numbers Game, by Kevin Buzzard\n"
 "* **Game Engine:** Alexander Bentkamp, Jon Eugster, Patrick Massot\n"
-"* **Spanish Translation:** Miguel Marco\n"
-"* **Russian Translation:** Konstantin Belyanin\n"
+"* **Spanish Translation:** [Miguel Marco](https://github.com/miguelmarco)\n"
+"* **Russian Translation:** [Konstantin Belyanin](https://github.com/k88-b)\n"
+"* **Chinese Translation:** [Nanoka42 (真理院七叶)](https://github.com/Nanoka42)\n"
 "\n"
 "## Resources\n"
 "\n"
@@ -108,7 +109,7 @@ msgid "*Game version: 4.4*\n"
 "[issue at the STG repo](https://github.com/djvelleman/STG4/issues)."
 msgstr ""
 
-#: Game.lean:85
+#: Game.lean:86
 msgid "A game about set theory."
 msgstr ""
 
@@ -1495,7 +1496,7 @@ msgid "In the next level we're going to prove that union is commutative; that is
 "to prove that intersection is commutative.  We begin by proving §1."
 msgstr ""
 
-#: Game.lean:86
+#: Game.lean:87
 msgid "In this game you will learn the basics of theorem proving in Lean by proving\n"
 "theorems about unions, intersections, and complements of sets."
 msgstr ""
